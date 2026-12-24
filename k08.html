@@ -710,7 +710,7 @@ function renderStart(){
     v.innerHTML = `<div class="hero"><div>
         <h1>${esc(M.label)}</h1>
         <div class="sub">${esc(M.subtitle)}</div>
-        <div class="qcard"><div class="ql">Тема курсової</div><p>${M.topic ? esc(M.topic) : 'ще не затверджена — з\'явиться тут після консультації 1'}</p></div>
+        <div class="qcard"><div class="ql">${M.topic ? 'Обрана тема курсової (затвердження — на консультації 1)' : 'Тема курсової'}</div><p>${M.topic ? esc(M.topic) : 'ще не затверджена — з\'явиться тут після консультації 1'}</p></div>
         <div class="lead">${M.lead}</div>
       </div>
       <aside class="side"><h3>Як працювати</h3><ol class="how">
